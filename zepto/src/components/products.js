@@ -1,0 +1,61 @@
+const productNames = [
+  "Fresh Apple",
+  "Banana",
+  "Orange",
+  "Tomato",
+  "Potato",
+  "Onion",
+  "Milk",
+  "Bread",
+  "Butter",
+  "Rice",
+  "Atta",
+  "Coffee",
+  "Tea",
+  "Chocolate",
+  "Chips",
+];
+
+const productImages = [
+  "https://placehold.co/300x300/png?text=Apple",
+  "https://placehold.co/300x300/png?text=Banana",
+  "https://placehold.co/300x300/png?text=Orange",
+  "https://placehold.co/300x300/png?text=Tomato",
+  "https://placehold.co/300x300/png?text=Potato",
+  "https://placehold.co/300x300/png?text=Onion",
+  "https://placehold.co/300x300/png?text=Milk",
+  "https://placehold.co/300x300/png?text=Bread",
+  "https://placehold.co/300x300/png?text=Butter",
+  "https://placehold.co/300x300/png?text=Rice",
+  "https://placehold.co/300x300/png?text=Atta",
+  "https://placehold.co/300x300/png?text=Coffee",
+  "https://placehold.co/300x300/png?text=Tea",
+  "https://placehold.co/300x300/png?text=Chocolate",
+  "https://placehold.co/300x300/png?text=Chips",
+];
+
+const weights = [
+  "1 Kg",
+  "500 g",
+  "250 g",
+  "1 L",
+  "750 ml",
+  "12 pcs",
+  "6 pcs",
+  "100 g",
+  "200 g",
+  "1 pc",
+  "2 Kg",
+  "5 pcs",
+  "400 g",
+  "750 g",
+  "300 g",
+];
+
+export const products = productNames.map((name, index) => ({
+  id: index + 1,
+  name,
+  image: productImages[index],
+  price: Math.floor(Math.random() * 180) + 20,
+  weight: weights[index],
+}));
